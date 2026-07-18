@@ -1,0 +1,65 @@
+{
+    "accuracy": 0.9333333333333333,
+    "precision_macro": 0.9444444444444445,
+    "recall_macro": 0.9333333333333332,
+    "f1_macro": 0.9326599326599326,
+    "confusion_matrix": [
+        [
+            10,
+            0,
+            0
+        ],
+        [
+            0,
+            8,
+            2
+        ],
+        [
+            0,
+            0,
+            10
+        ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n      setosa       1.00      1.00      1.00        10\n  versicolor       1.00      0.80      0.89        10\n   virginica       0.83      1.00      0.91        10\n\n    accuracy                           0.93        30\n   macro avg       0.94      0.93      0.93        30\nweighted avg       0.94      0.93      0.93        30\n",
+    "best_model_name": "DecisionTreeClassifier",
+    "model_comparison": {
+        "LogisticRegression": {
+            "cv_accuracy": 0.9583333333333334,
+            "best_params": {
+                "C": 1,
+                "max_iter": 1000,
+                "solver": "lbfgs"
+            }
+        },
+        "KNeighborsClassifier": {
+            "cv_accuracy": 0.9666666666666668,
+            "best_params": {
+                "n_neighbors": 3,
+                "weights": "uniform"
+            }
+        },
+        "SVC": {
+            "cv_accuracy": 0.975,
+            "best_params": {
+                "C": 0.1,
+                "gamma": "scale",
+                "kernel": "linear"
+            }
+        },
+        "DecisionTreeClassifier": {
+            "cv_accuracy": 0.9833333333333334,
+            "best_params": {
+                "criterion": "gini",
+                "max_depth": 2
+            }
+        },
+        "RandomForestClassifier": {
+            "cv_accuracy": 0.9583333333333334,
+            "best_params": {
+                "criterion": "gini",
+                "max_depth": 3,
+                "n_estimators": 50
+            }
+        }
+    }
+}
